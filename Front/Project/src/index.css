@@ -1,0 +1,14 @@
+
+
+@font-face{
+    font-family: 'logoFont';
+    font-weight:900;
+    src: url('./Font/Ouvality.ttf') format(truetype);
+    font-style: normal;
+}
+@font-face{
+    font-family: 'ForumFont';
+    font-weight:900;
+    src: url('./Font/Forum-Regular.ttf') format(truetype);
+     font-style: normal;
+}

@@ -1,0 +1,39 @@
+*{
+    margin: 0   ;
+    padding: 0;
+    box-sizing: border-box;
+}
+.galery{
+width: 100%;
+   background-color: #F6EEDC;
+    padding-top: 2rem;
+}
+.baner1{
+    position: relative;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+.baner1 hr{
+    position: absolute;
+width: 100%;
+margin-top: 80px;
+height: 1px; 
+border-color: #C3B9AC solid;
+
+}
+.baner1 img{
+    z-index: 10 !important;
+     width: clamp(230px, 50vw, 824px);
+ 
+    height: auto;
+    display: block;
+}
+.baner1 button{
+    font-size: clamp(1rem, 4vw, 1.5rem);
+     background-color: #644735;
+     font-family: 'ForumFont';
+     color: #EEE9E4;
+    width: clamp(119px, 30vw, 286px);
+}
